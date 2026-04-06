@@ -1,0 +1,15 @@
+# Request: zero-based detection index from the latest DetectObjectsV2 response
+int32 id
+
+---
+# Response
+bool success
+float32 signed_aspect_ratio # signed aspect ratio of the target object, as estimated by the Object Property Estimation stage. This is the value that the wrist policy will use to determine the appropriate wrist angle for grasping.
+string class_name # class name of the target object, as estimated by the Object Property Estimation stage. This is used for informational purposes and is not required by the wrist policy, but it may be useful for debugging and analysis.
+float32 x # pixel coordinates of the center of the bounding box
+float32 y # pixel coordinates of the center of the bounding box
+float32 width # pixel width of the bounding box
+float32 height # pixel height of the bounding box
+float32 x_mm # x coordinate of the object in the robot's base frame (mm)
+float32 y_mm # y coordinate of the object in the robot's base frame (mm)
+float32 z_mm # z coordinate of the object in the robot's base frame (mm)
