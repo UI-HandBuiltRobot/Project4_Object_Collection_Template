@@ -28,9 +28,7 @@ def generate_launch_description():
         executable='Object_collector_action_server.py',
         name='grasping_commander_action_node',
         output='both',
-        arguments=[
-                '--ros-args',
-                '--log-file-name', 'grasping_commander_action_node']
+        arguments=['--ros-args']
     )
 
     q_learning_node = Node(
@@ -38,9 +36,7 @@ def generate_launch_description():
         executable='q_learning_hand.py',
         name='q_learning_service',
         output='both',
-        arguments=[
-                '--ros-args',
-                '--log-file-name', 'q_learning_service']
+        arguments=['--ros-args']
     )
 
     external_dependency_notice = LogInfo(
@@ -52,9 +48,7 @@ def generate_launch_description():
         executable='grasp_action_client_gui.py',
         name='grasp_action_client_gui_node',
         output='both',
-        arguments=[
-                '--ros-args',
-                '--log-file-name', 'grasp_action_client_gui_node']
+        arguments=['--ros-args']
     )
 
     return LaunchDescription([

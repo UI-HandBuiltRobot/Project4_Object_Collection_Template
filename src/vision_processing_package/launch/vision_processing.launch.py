@@ -47,7 +47,7 @@ def generate_launch_description():
         name='vision_inference_service_v2',
         prefix=[venv],
         output='both',
-        arguments=['--ros-args', '--log-file-name', 'vision_inference_service_v2'],
+        arguments=['--ros-args'],
     )
 
     bbox_to_xyz_node = Node(
